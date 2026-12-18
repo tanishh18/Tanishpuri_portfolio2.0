@@ -740,3 +740,5 @@ body:not(.intro-done) .cut{transition-duration:1.1s}
 @media (max-width:900px){.score .sub{white-space:normal}}
 
 .player-copy blockquote{font-size:clamp(1.2rem,1.85vw,1.7rem);line-height:1.15}
+
+.footer{justify-content:flex-end}

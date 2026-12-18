@@ -65,7 +65,6 @@ const startIntro = () => {
   setTimeout(startIntro, 300);
   setTimeout(() => loader.classList.add('gone'), 1200);
 })();
-$('#year').textContent = new Date().getFullYear();
 
 /* ---------- ticker: duplicate for a seamless loop ---------- */
 const tt = $('#tickerTrack'); tt.innerHTML += tt.innerHTML;
